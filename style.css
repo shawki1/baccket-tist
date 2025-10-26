@@ -1,0 +1,99 @@
+/* الأساسيات */
+:root {
+    --primary-color: #2c5aa0;    /* اللون الأساسي */
+    --secondary-color: #f8f9fa;  /* اللون الثانوي */
+    --accent-color: #ff6b35;     /* لون التمييز */
+    --text-color: #333;          /* لون النص */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/* قسم الهيرو */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color), #1e3a8a);
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-section .btn {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+}
+
+/* بطاقات المستويات */
+.grade-card {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.grade-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.grade-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.grade-card .card-body {
+    padding: 1.5rem;
+}
+
+/* تخصيص Bootstrap للغة العربية */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    margin-left: 1rem;
+}
+
+/* التصميم المتجاوب */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+        text-align: center;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .grade-card {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+}
